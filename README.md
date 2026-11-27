@@ -17,42 +17,42 @@ Puedes encontrar como funciona cada apartado dando clic en los enlaces de las pr
 
 Las prestaciones son todas aquellas características que me gustaría añadir en algún momento al dispositivo, aunque no sean posibles en los cuatro meses de la asignatura.
 
-# <u>**PRESTACIONES**</u>
+# **PRESTACIONES**
 
-- [ ]  **SINCRONIZACIÓN CON EL DAW**
-    - [x]  **Tempo**
-    - [ ]  Posición
-    - [x]  **Subdivisiones:**
-        - [x]  **Binarias**
-        - [x]  **Ternarias**
-        - [x]  **Compuestas**
-    - [ ]  Ligado de los pasos
-    - [x]  **Decidir si recibe MIDI_CLOCK o si lo envía**
-- [ ]  **PASOS EDITABLES**
-    - [x]  **Muteado de los pasos**
-    - [x]  **Edición del número de pasos (Max de 16)**
-    - [x]  **Extender la secuencia a 32 mediante los botones de slot**
-    - [ ]  Extensión del paso
-- [x]  **CONTROL**
-    - [x]  **Potenciómetros para cada valor de la secuencia**
-    - [x]  **Pulsadores para el muteado y desmuteado**
-    - [x]  **Botones de control de la pantalla**
-    - [x]  **Escoger fácilmente la octava de cada una de las notas**
-    - [x]  **Escoger fácilmente la velocity de cada una de las notas**
-    - [x]  Transportar según nota de entrada de otro controlador
-    - [x]  **Mapear posición del potenciómetro a una escala**
-    - [x]  **Botones para iniciar y parar la secuencia con leds que lo visualicen**
-- [ ]  **CONEXIONES**
-    - [x]  **USB**
-    - [ ]  Opcional DIN4
-- [x]  **ENVÍO**
-    - [x]  **Notas a diferentes alturas**
-    - [x]  **Notas con diferentes velocidades**
-    - [x]  **Control Change**
-    - [x]  **Enviar varias secuencias a la vez**
-- [x]  **PRESETS**
-    - [x]  **Guardar las secuencias y los patterns en una SD**
-    - [x]  **Guardar las secuencias en slots para cargarlas automaticamente**
+- [ ] **SINCRONIZACIÓN CON EL DAW**
+  - [x] **Tempo**
+  - [ ] Posición
+  - [x] [**Subdivisiones:**](https://www.notion.so/36fbd598080780d9bde0de2cc4f7dc47)
+    - [x] **Binarias **
+    - [x] **Ternarias**
+    - [x] **Compuestas**
+  - [ ] Ligado de los pasos
+  - [x] [**Decidir si recibe MIDI_CLOCK o si lo envía**](https://www.notion.so/36fbd598080780c8bdfbc918d2e3e9ef)
+- [ ] **PASOS EDITABLES**
+  - [x] [**Muteado de los pasos**](https://www.notion.so/36fbd598080780419057ef35fa2849cf)
+  - [x] [**Edición del número de pasos (Max de 16)**](https://www.notion.so/36fbd59808078011a2aadc185fa75882)
+  - [x] **Extender la secuencia a 32 mediante los botones de slot**
+  - [ ] Extensión del paso
+- [x] **CONTROL**
+  - [x] **Potenciómetros para cada valor de la secuencia**
+  - [x] [**Pulsadores para el muteado y desmuteado**](https://www.notion.so/36fbd598080780419057ef35fa2849cf)
+  - [x] **Botones de control de la pantalla**
+  - [x] [**Escoger fácilmente la octava de cada una de las notas**](https://www.notion.so/36fbd598080780fea1caeed5433170bc)
+  - [x] [**Escoger fácilmente la velocity de cada una de las notas**](https://www.notion.so/36fbd598080780eea508ef71374ae587)
+  - [x] Transportar según nota de entrada de otro controlador
+  - [x] [**Mapear posición del potenciómetro a una escala**](https://www.notion.so/36fbd598080780b19d55cec38a8eafa3)
+  - [x] **Botones para iniciar y parar la secuencia con leds que lo visualicen**
+- [ ] **CONEXIONES**
+  - [x] **USB**
+  - [ ] Opcional DIN4
+- [x] **ENVÍO**
+  - [x] **Notas a diferentes alturas**
+  - [x] [**Notas con diferentes velocidades**](https://www.notion.so/36fbd598080780eea508ef71374ae587)
+  - [x] [**Control Change**](https://www.notion.so/36fbd598080780c189a0f2511ea4e083)
+  - [x] [**Enviar varias secuencias a la vez**](https://www.notion.so/36fbd59808078066aa01e511496fedfd)
+- [x] [**PRESETS**](https://www.notion.so/36fbd59808078064a17fe55298546050)
+  - [x] **Guardar las secuencias y los patterns en una SD**
+  - [x] **Guardar las secuencias en slots para cargarlas automaticamente**
 # **MATERIAL NECESARIO**
 
 1. x1 Arduino mega
@@ -67,8 +67,7 @@ Las prestaciones son todas aquellas características que me gustaría añadir en
 1. x40 Cables Dupont Macho-Hembra
 1. x5 Resistencias para los leds
 1. X5 Leds
-1. Ribbon con clavija FC10P
-1. Cables Dupont x50
+1. Ribbon con clavija FC10P (No Recomendable)
 # **SOFTWARE**
 
 1. [LoopMidi](https://www.tobias-erichsen.de/software/loopmidi.html)
@@ -115,6 +114,8 @@ Las prestaciones son todas aquellas características que me gustaría añadir en
 
 
 # **SUBPÁGINAS DEL NOTION**
+
+
 
 
 
